@@ -1,2 +1,4 @@
-##Buying Bot
+Buying Bot
+
+user start bot --> purchase plan --> share refer to "x" --> "x" purchase any plan --> 40% commission will get to "a" (first person) --> after approving commission by admin it will get to "a" (first person)
 
